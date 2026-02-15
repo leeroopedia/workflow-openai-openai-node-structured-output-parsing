@@ -1,0 +1,33 @@
+{
+  "name": "workflow-openai-structured-output-parsing",
+  "version": "1.0.0",
+  "description": "Extract structured, schema-validated data from OpenAI language models using Zod schemas and auto-parsing helpers",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start:basic": "npx ts-node src/examples/basic_parsing.ts",
+    "start:streaming": "npx ts-node src/examples/streaming_parsing.ts",
+    "start:responses": "npx ts-node src/examples/responses_api_parsing.ts",
+    "start:entity": "npx ts-node src/examples/entity_extraction.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "openai",
+    "structured-output",
+    "zod",
+    "schema-validation",
+    "llm",
+    "parsing"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^6.22.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
